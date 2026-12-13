@@ -13246,6 +13246,13 @@
       "tokens": 1,
       "timestamp": "2026-12-13T23:58:44.474Z",
       "source": "apikey"
+    },
+    {
+      "model": "modelo1",
+      "ip": "115.130.201.110",
+      "tokens": 1135,
+      "timestamp": "2026-12-13T23:59:49.471Z",
+      "source": "apikey"
     }
   ],
   "stats": {
@@ -13411,10 +13418,11 @@
       ]
     },
     "modelo1": {
-      "totalTokens": 291394,
-      "totalRequests": 66,
+      "totalTokens": 292529,
+      "totalRequests": 67,
       "uniqueIPs": [
-        "172.19.0.1"
+        "172.19.0.1",
+        "115.130.201.110"
       ]
     },
     "modelo14": {
@@ -14040,17 +14048,18 @@
     },
     "115.130.201.110": {
       "ip": "115.130.201.110",
-      "count": 1,
-      "lastSeen": "2026-12-13T23:58:44.474Z",
+      "count": 2,
+      "lastSeen": "2026-12-13T23:59:49.471Z",
       "models": [
-        "modelo2"
+        "modelo2",
+        "modelo1"
       ],
-      "tokens": 1,
+      "tokens": 1136,
       "sources": {
-        "apikey": 1
+        "apikey": 2
       }
     }
   },
-  "lastUpdated": "2026-12-13T23:58:53.570Z",
+  "lastUpdated": "2026-12-13T23:59:50.085Z",
   "resetAt": "2026-10-11T18:54:52.538Z"
 }
